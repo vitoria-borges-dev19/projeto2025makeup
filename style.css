@@ -1,0 +1,144 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+p{color:rgb(0, 0, 0);
+text-align: center;
+margin-top: 10px;
+
+}
+
+
+
+span{
+
+text-align: center;
+font-weight: bold; font-size: 2.5rem;
+opacity: 0.8;
+text-shadow: 1px 1px 2px black;
+}
+
+main {
+    background-color: rgb(233, 233, 233);
+    padding: 30px 30px 30px;
+    margin: 10px 10px 10px;
+    border-radius: 20px;
+}
+
+header {
+    background-color: rgb(139, 20, 89);
+    text-align: center;
+}
+
+section {
+    padding: 10px;
+}
+
+
+header {
+    background-color: #dcb7c3;
+    color: white;
+    padding: 15px;
+    font-size: 1.2em;
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+hr {
+    border: 0;
+    height: 1px;
+}
+
+/* Estilo do Mini Jogo */
+.quiz-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: #fff;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.quiz-container h2 {
+    color: #d81b60;
+}
+
+.quiz-btn {
+    background: #f48fb1;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.quiz-btn:hover {
+    background: #ec407a;
+}
+
+.question {
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #c2185b;
+}
+
+footer {
+    background: #f48fb1;
+    color: white;
+    padding: 15px;
+    font-size: 0.9em;
+}
+
+h1{ text-align: center;}
+
+    input[type="text"], input[type="password"] {
+    margin-left: 300px;
+    border-radius: 8px;
+
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background-color: #ffe6f2;
+    }
+
+    /* Estilo da barra */
+    .navbar {
+      background-color: #ffb6c1;
+      padding: 15px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    /* Estilo dos links */
+    .navbar a {
+      text-decoration: none;
+      color: white;
+      font-weight: bold;
+      padding: 8px 16px;
+      border-radius: 20px;
+      
+    }
+
+    /* Efeito ao passar o mouse */
+    .navbar a:hover {
+      background-color: #ff89ac;
+    }
+
+    img {
+        border: solid 2px pink;
+        border-radius: 10px;
+    }
